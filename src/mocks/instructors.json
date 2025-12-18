@@ -1,0 +1,14 @@
+[
+  {
+    "id": "i1",
+    "name": "Ahmet Yılmaz",
+    "branch": "React",
+    "isAvailable": true
+  },
+  {
+    "id": "i2",
+    "name": "Elif Demir",
+    "branch": "JavaScript",
+    "isAvailable": true
+  }
+]
